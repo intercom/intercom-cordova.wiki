@@ -1,1 +1,1 @@
-# Security Tested By @sameerphad72 🥇 {Reported}
+Welcome to intercom! By @sameerphad72
